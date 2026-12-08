@@ -139,7 +139,7 @@ function bar(n,show=true){$("#bar").style.opacity=show?1:0;
 const R={
  title(){hud();bar(0,false);return `<div class="scr"><div class="title"><img src="imagen.png" alt="Planeta con casco de seguridad">
   <div><h1><span>MODO</span><span>SEGURO</span></h1><p>${esc(D.subtitulo)}</p><span class="start">${ic("FaPlay")}PRESIONA START</span></div></div>
-  <div class="datos"><b>Jenifer Daniela Urbano Córdoba</b><br>Ficha 3336511, SENA Regional Nariño<br>Evidencia GA8-220601501-AA4-EV01</div></div>`},
+  <div class="datos"><b>Jenifer Daniela Urbano Córdoba</b><br>Ficha 3336511, SENA<br>Evidencia GA8-220601501-AA4-EV01</div></div>`},
  mision(){hud();bar(0);SFX.start();return `<div class="scr mis"><div class="kick">MISIÓN</div><h2>Encontrar 12 oportunidades de mejora en mi casa y mi barrio</h2>
   <div class="steps"><div class="step">${ic("FaTriangleExclamation","var(--red)")}<b>1. Detectar</b><span>el riesgo o el impacto ambiental</span></div>
   <div class="step">${ic("FaCircleCheck","var(--grn)")}<b>2. Desbloquear</b><span>la mejora con una acción real</span></div>
@@ -155,7 +155,7 @@ const R={
   <div class="cnt"><b style="color:var(--yel)">6 SST</b> + <b style="color:var(--grn)">6 medio ambiente</b></div>
   <div class="grid">${D.niveles.map((L,i)=>`<div class="ach" style="animation-delay:${.15+i*.12}s"><div class="o" style="color:${C[L.tipo]}">${ic(L.icon)}<div class="ok">${I.FaCircleCheck}</div></div><span>${esc(L.titulo)}</span></div>`).join("")}</div></div>`},
  creditos(){hud();bar(12,false);return `<div class="scr"><div class="cred"><div class="l"><div class="kick" style="margin:0">CRÉDITOS</div>
-  <small>Guion, grabación y edición</small><b>Jenifer Daniela Urbano Córdoba</b>Tecnología en Desarrollo de Videojuegos y Entornos Interactivos<br>Ficha 3336511, SENA Regional Nariño
+  <small>Guion, grabación y edición</small><b>Jenifer Daniela Urbano Córdoba</b>Tecnología en Desarrollo de Videojuegos y Entornos Interactivos<br>Ficha 3336511, SENA
   <small>Fuentes</small>Decreto 1072 de 2015 y GTC 45 (SST)<br>Resolución 2184 de 2019 (código de colores)<br>UNGRD: plan familiar de emergencias</div>
   <div class="go">GAME OVER<span>para los riesgos</span></div></div></div>`}
 };
