@@ -1,0 +1,170 @@
+{
+  "titulo": "Modo Seguro",
+  "subtitulo": "12 oportunidades de mejora en medio ambiente y SST en mi casa y mi barrio",
+  "niveles": [
+    {
+      "n": 1,
+      "tipo": "SST",
+      "zona": "Habitación",
+      "titulo": "Puesto de estudio",
+      "icon": "FaComputer",
+      "riesgo": "Horas frente al computador con mala postura",
+      "mejora": "Pantalla a la altura de los ojos, pausas activas y regla 20-20-20",
+      "tiempo": "1:00 - 1:22",
+      "toma": "Tú sentada encorvada frente al PC (antes) y luego con la pantalla subida sobre libros y espalda apoyada (después).",
+      "voz": "Nivel uno: mi puesto de estudio. Aquí paso muchas horas programando, y la mala postura causa dolor de cuello, espalda y fatiga visual. Mejora desbloqueada: subir la pantalla a la altura de los ojos, apoyar la espalda y aplicar la regla 20-20-20: cada 20 minutos, mirar algo a 6 metros durante 20 segundos."
+    },
+    {
+      "n": 2,
+      "tipo": "SST",
+      "zona": "Habitación",
+      "titulo": "Multitomas y cables",
+      "icon": "FaPlug",
+      "riesgo": "Multitoma sobrecargada y cables en el piso",
+      "mejora": "Canalizar cables y no conectar equipos de alto consumo juntos",
+      "tiempo": "1:22 - 1:44",
+      "toma": "Primer plano de la multitoma llena y cables sueltos; después, cables recogidos con amarres o canaleta.",
+      "voz": "Nivel dos: los cables. Una multitoma con muchos equipos se calienta y puede causar un cortocircuito o un incendio, y los cables sueltos en el piso provocan tropiezos. Mejora: recoger los cables con amarres o canaleta, y no conectar en la misma multitoma la plancha, el calentador y el computador."
+    },
+    {
+      "n": 3,
+      "tipo": "AMBIENTE",
+      "zona": "Habitación",
+      "titulo": "Energía en espera",
+      "icon": "FaBolt",
+      "riesgo": "Cargadores y equipos conectados sin usarse",
+      "mejora": "Desconectar, usar modo ahorro y cambiar a bombillos LED",
+      "tiempo": "1:44 - 2:06",
+      "toma": "Mano desconectando cargadores; un bombillo LED siendo cambiado o encendido.",
+      "voz": "Nivel tres: la energía fantasma. Los cargadores y equipos en espera siguen consumiendo energía aunque no los usemos. Mejora: desconectarlos, activar el modo de suspensión del computador y cambiar los bombillos por LED, que gastan mucho menos. Es bueno para el planeta y para el recibo de la luz."
+    },
+    {
+      "n": 4,
+      "tipo": "SST",
+      "zona": "Escaleras",
+      "titulo": "Escaleras y pasillo",
+      "icon": "FaStairs",
+      "riesgo": "Poca luz y objetos en el paso",
+      "mejora": "Iluminar, despejar el paso y poner cinta antideslizante",
+      "tiempo": "2:06 - 2:28",
+      "toma": "Escaleras con poca luz y un objeto en un escalón; luego despejadas y con la luz encendida.",
+      "voz": "Nivel cuatro: las escaleras. Igual que en el caso de Vestidos y costuras que analicé, la poca luz y los objetos en el paso causan caídas. Mejora: poner una luz suficiente, mantener los escalones despejados y usar cinta antideslizante. Una caída en casa también puede terminar en una fractura."
+    },
+    {
+      "n": 5,
+      "tipo": "SST",
+      "zona": "Cocina",
+      "titulo": "Gas de la cocina",
+      "icon": "FaFire",
+      "riesgo": "Manguera de gas vieja y sin revisión",
+      "mejora": "Revisar fugas con agua jabonosa y cambiar la manguera a tiempo",
+      "tiempo": "2:28 - 2:50",
+      "toma": "Primer plano de la manguera o la válvula del gas; aplicando agua jabonosa con una esponja.",
+      "voz": "Nivel cinco: el gas. Una manguera reseca o una válvula floja pueden causar una fuga, un incendio o una intoxicación. Mejora: revisar las conexiones con agua jabonosa, si salen burbujas hay fuga; cambiar la manguera cuando esté reseca y cerrar la válvula al salir de casa."
+    },
+    {
+      "n": 6,
+      "tipo": "AMBIENTE",
+      "zona": "Cocina",
+      "titulo": "Aceite usado",
+      "icon": "FaBottleDroplet",
+      "riesgo": "Aceite de cocina vertido al lavaplatos",
+      "mejora": "Guardarlo en una botella y llevarlo a un punto de acopio",
+      "tiempo": "2:50 - 3:12",
+      "toma": "Aceite frío pasando con un embudo a una botella plástica tapada y rotulada.",
+      "voz": "Nivel seis: el aceite usado. Un solo litro de aceite que se va por el lavaplatos contamina muchísima agua y tapa las tuberías. Mejora: dejarlo enfriar, guardarlo en una botella plástica bien tapada y llevarlo a un punto de recolección de aceite usado."
+    },
+    {
+      "n": 7,
+      "tipo": "AMBIENTE",
+      "zona": "Cocina",
+      "titulo": "Separar residuos",
+      "icon": "FaRecycle",
+      "riesgo": "Toda la basura en una sola bolsa",
+      "mejora": "Separar en blanco (aprovechable), verde (orgánico) y negro (no aprovechable)",
+      "tiempo": "3:12 - 3:34",
+      "toma": "Tres bolsas o canecas (blanca, verde y negra) y tú depositando cada residuo donde corresponde.",
+      "voz": "Nivel siete: la basura. Cuando todo va en una sola bolsa, lo que se podía reciclar termina en el relleno. Mejora: usar el código de colores de la Resolución 2184 de 2019: blanco para plástico, papel y vidrio limpios; verde para orgánicos, y negro para lo que no se aprovecha."
+    },
+    {
+      "n": 8,
+      "tipo": "SST",
+      "zona": "Baño y lavadero",
+      "titulo": "Productos de aseo",
+      "icon": "FaSprayCan",
+      "riesgo": "Cloro y otros productos mezclados y sin rótulo",
+      "mejora": "No mezclar, rotular los envases y guardarlos en alto",
+      "tiempo": "3:34 - 3:56",
+      "toma": "Productos de aseo desordenados en el piso; luego ordenados en una repisa alta con rótulos.",
+      "voz": "Nivel ocho: los productos de aseo. Mezclar cloro con otros limpiadores produce gases tóxicos, y un envase sin rótulo puede causar una intoxicación. Mejora: nunca mezclarlos, ventilar al limpiar, usar guantes, rotular los envases reutilizados y guardarlos en alto, lejos de los niños y de las mascotas."
+    },
+    {
+      "n": 9,
+      "tipo": "AMBIENTE",
+      "zona": "Baño y lavadero",
+      "titulo": "Ahorro de agua",
+      "icon": "FaFaucetDrip",
+      "riesgo": "Llaves que gotean y duchas largas",
+      "mejora": "Reparar fugas, duchas cortas y reutilizar el agua de la lavadora",
+      "tiempo": "3:56 - 4:18",
+      "toma": "Llave goteando en cámara lenta; balde recogiendo el agua de la lavadora para el aseo del piso.",
+      "voz": "Nivel nueve: el agua. Una llave que gotea desperdicia litros cada día. Mejora: reparar las fugas, cerrar la llave mientras me cepillo, tomar duchas de cinco minutos y reutilizar el agua de la lavadora para lavar el patio o el baño."
+    },
+    {
+      "n": 10,
+      "tipo": "SST",
+      "zona": "Toda la casa",
+      "titulo": "Plan de emergencia",
+      "icon": "FaKitMedical",
+      "riesgo": "Sin botiquín completo ni plan familiar ante sismos y el Galeras",
+      "mejora": "Plan familiar, punto de encuentro y mochila de emergencia",
+      "tiempo": "4:18 - 4:40",
+      "toma": "Botiquín abierto revisando su contenido; mochila con linterna, agua, documentos y radio.",
+      "voz": "Nivel diez: las emergencias. En Pasto vivimos cerca del volcán Galeras y en zona sísmica, y muchas familias no saben qué hacer. Mejora: armar un plan familiar con rutas y un punto de encuentro, tener el botiquín completo y una mochila con agua, linterna, radio, medicamentos y copia de los documentos."
+    },
+    {
+      "n": 11,
+      "tipo": "AMBIENTE",
+      "zona": "Toda la casa",
+      "titulo": "Pilas y aparatos viejos",
+      "icon": "FaBatteryQuarter",
+      "riesgo": "Pilas y celulares viejos en la basura común",
+      "mejora": "Llevarlos a los puntos de recolección posconsumo",
+      "tiempo": "4:40 - 5:02",
+      "toma": "Cajón con pilas, cargadores y un celular viejo; tú metiéndolos en una caja rotulada.",
+      "voz": "Nivel once: los residuos electrónicos. Las pilas y los celulares tienen metales pesados que contaminan el suelo y el agua si van a la basura común. Mejora: guardarlos en una caja aparte y llevarlos a los puntos de recolección posconsumo de supermercados y almacenes."
+    },
+    {
+      "n": 12,
+      "tipo": "AMBIENTE",
+      "zona": "Mi barrio",
+      "titulo": "Calles y quebradas",
+      "icon": "FaTrashCan",
+      "riesgo": "Basura en andenes y quebradas, y andenes dañados",
+      "mejora": "Sacar la basura en el horario de EMAS, no arrojar residuos y reportar daños",
+      "tiempo": "5:02 - 5:24",
+      "toma": "Andén o esquina del barrio con basura o un hueco; la quebrada o zona verde más cercana (sin acercarte a riesgos).",
+      "voz": "Nivel doce, el jefe final: mi barrio. La basura en los andenes y las quebradas tapa alcantarillas, atrae plagas y contamina el agua, y los andenes dañados causan caídas. Mejora: sacar la basura solo en el horario de recolección de EMAS, no arrojar residuos y reportar los daños a la Alcaldía de Pasto."
+    }
+  ],
+  "intro": {
+    "tiempo": "0:00 - 0:40",
+    "toma": "Página Modo Seguro, paso 1: pantalla de título con Presiona start.",
+    "voz": "¡Hola! Soy Jenifer Urbano, aprendiz del SENA en Desarrollo de Videojuegos, ficha 3336511. Como me encantan los videojuegos, hoy convertí mi casa y mi barrio en Pasto en un juego llamado Modo Seguro. La misión: encontrar doce oportunidades de mejora en medio ambiente y en seguridad y salud en el trabajo, porque los riesgos no solo están en la empresa, también están donde estudiamos, trabajamos y vivimos. Como estoy de viaje, recreé mi casa con imágenes simuladas en 3D, pero estas mejoras sí las voy a aplicar. ¿Lista la partida? Presiona start."
+  },
+  "mision": {
+    "tiempo": "0:40 - 1:00",
+    "toma": "Tarjeta de reglas; toma rápida recorriendo la casa con el celular (tipo cámara en primera persona).",
+    "voz": "Las reglas son sencillas: cada nivel es un lugar real. Primero detecto el riesgo o el impacto ambiental y luego desbloqueo la mejora. Las tarjetas amarillas son de SST y las verdes de medio ambiente. Empezamos en mi habitación, que también es mi lugar de estudio y de trabajo."
+  },
+  "resumen": {
+    "tiempo": "5:24 - 5:45",
+    "toma": "Tarjeta de puntaje con las 12 mejoras; montaje rápido de las tomas del después.",
+    "voz": "¡Misión cumplida! Doce mejoras desbloqueadas: seis de SST y seis de medio ambiente. Ninguna necesita mucho dinero; casi todas son hábitos: ordenar, desconectar, separar, revisar y prevenir."
+  },
+  "cierre": {
+    "tiempo": "5:45 - 6:25",
+    "toma": "Página, paso 40: créditos con Game over para los riesgos.",
+    "voz": "Mis compromisos son hacer pausas activas mientras programo, separar los residuos todos los días y revisar el gas y los cables cada mes. Algo que aprendí con el caso de Vestidos y costuras es que un riesgo reportado que no se atiende termina en un accidente, y eso también pasa en casa. Te invito a jugar tu propia partida de Modo Seguro. Gracias por ver. Soy Jenifer Urbano y esto fue Game Over… pero para los riesgos."
+  }
+}
