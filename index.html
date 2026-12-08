@@ -127,8 +127,9 @@ const SFX={start:()=>tone([[523,.09],[659,.09],[784,.09],[1047,.18]]),alert:()=>
  coin:()=>tone([[988,.08],[1319,.28]]),win:()=>tone([[523,.12],[659,.12],[784,.12],[1047,.12],[784,.1],[1047,.36]])};
 
 function foto(n,fase){const base=`fotos/nivel${pad(n)}_${fase}`;
- return `<img src="${base}.png" alt="" onload="this.nextElementSibling.remove();this.insertAdjacentHTML('afterend','<span class=sim>SIMULACIÓN</span>')" onerror="if(!this.dataset.p){this.dataset.p=1;this.src='${base}.jpg'}else{this.remove()}">
- <div class="ph">${ic("FaCamera")}Pon aquí tu foto real<code>${base}.jpg</code></div>`}
+ return `<img src="${base}.png" alt="" decoding="async"><span class=sim>SIMULACIÓN</span>`}
+// precargar todas las imágenes para que aparezcan al instante
+for(let n=1;n<=12;n++)for(const f of["antes","despues"]){const im=new Image();im.src=`fotos/nivel${pad(n)}_${f}.png`}
 
 function hud(L){if(!L){$("#hud").innerHTML="";return}
  $("#hud").innerHTML=`<span class="tag" style="background:${C[L.tipo]}">${L.tipo==="SST"?"SST":"MEDIO AMBIENTE"}</span><span class="zona">${esc(L.zona)}</span>
